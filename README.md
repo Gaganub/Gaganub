@@ -91,7 +91,7 @@ M.Sc. Financial Engineering | Published researcher | MIT OCW student
 - Developed analytical models processing 500,000+ real-time records with 95% accuracy
 - Implemented anomaly detection providing 48-hour advance failure alerts
 - Created audit-ready Power BI dashboards for stakeholder reporting
-
+ 
 📱 **School Management Application Development**
 - Led frontend team for React Native app at Vishwachetana Vidyaniketana, Davangere
 - Designed UI/UX layouts, wireframes, and interactive prototypes
