@@ -131,8 +131,8 @@ I find and evaluate pre-seed and seed-stage startups for venture capital firms a
 **Advertising exchange for AI applications** · TOKEN2049 ORIGINS · Singapore · October 2026
 
 <p align="center">
-  <a href="https://github.com/Gaganub/axp-one"><img src="assets/axp-demo.png" width="450" alt="axp.one advertising exchange landing page. Open the repository."></a>
-  <img src="assets/campaigns.svg" width="450" alt=" Of 128 planned campaigns, 39 delivered ads, 65 competed without deliveries, 21 were idle and three channel openings expired.">
+  <a href="https://github.com/Gaganub/axp-one"><img src="assets/axp-demo.png" width="410" alt="axp.one advertising exchange landing page. Open the repository."></a>
+  <img src="assets/campaigns.svg" width="410" alt=" Of 128 planned campaigns, 39 delivered ads, 65 competed without deliveries, 21 were idle and three channel openings expired.">
 </p>
 
 **axp.one** is a startup co-founded by [Manik Biradar](https://www.linkedin.com/in/manikbiradar2003/) and [Akshat Gada](https://www.linkedin.com/in/akshat-gada-719076228/). They joined them at the **TOKEN2049 ORIGINS Hackathon** to work on technical improvements to the existing exchange. The three of us presented the updated product in Singapore.
