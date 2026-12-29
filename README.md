@@ -12,13 +12,15 @@
   <a href="mailto:gubwork.21@gmail.com"><img src="assets/gmail.svg" width="106" alt="Gmail" title="Gmail"></a>
 </p>
 
-I’m **Gagan Umesh Biradar**, an **Application Engineer** at **Space Energy Systems Private Limited** (Bengaluru), currently on deputation to the **U R Rao Satellite Centre (URSC), ISRO**, where I contribute to the **[Gaganyaan G1](#aerospace-avionics-and-radar)** mission.
+I'm **Gagan Umesh Biradar**, an **Application Engineer** at **Space Energy Systems Private Limited** in Bengaluru. I'm currently on deputation to the **U R Rao Satellite Centre (URSC), ISRO**, where I work on the **[Gaganyaan G1](#aerospace-avionics-and-radar)** mission.
 
-I work in deep tech—developing **avionics test software** and **Battery Management System (BMS) & monitoring applications**—alongside handling **business and executive operations** in the Founder’s Office.
+I write **avionics test software** and build monitoring applications for **battery management systems (BMS)**. I also handle **business and executive operations** in the Founder’s Office.
 
-Outside my day role, I contribute to **AI model evaluation** at **[Mercor](#mercor)** and scout early-stage startups across **[Bengaluru and Singapore](#independent-startup-scouting)** for family offices and investors across both ecosystems. I’m also pursuing an **M.Sc. in Financial Engineering** at **WorldQuant University** through a distance learning program, while studying corporate finance through the **Corporate Finance Institute (CFI)**.
+I evaluate AI models at **[Mercor](#mercor)** and scout early-stage startups in **[Bengaluru and Singapore](#independent-startup-scouting)** for family offices and other investors.
 
-[Projects](#projects) · [Experience](#experience) · [AI systems](#ai-systems) · [Forecasting](#forecasting) · [Education](#education) · [Technical stack](#technical-stack) · [Contact](#contact)
+I'm pursuing an **M.Sc. in Financial Engineering** by distance learning at **WorldQuant University** and studying corporate finance through the **Corporate Finance Institute (CFI)**.
+
+[Experience](#experience) · [Projects](#projects) · [AI systems](#ai-systems) · [Forecasting](#forecasting) · [Education](#education) · [Technical stack](#technical-stack) · [Contact](#contact)
 
 ## <img src="assets/sec-01.svg" width="46" height="22" alt="01">Engineering overview
 
@@ -29,13 +31,99 @@ Outside my day role, I contribute to **AI model evaluation** at **[Mercor](#merc
 
 | Project | Timing | Application |
 | --- | ---: | --- |
-| LEOS | **32 ms** | Communication target between the bus controller and remote terminal |
-| [axp.one](https://github.com/Gaganub/axp-one) | **200 ms** | Design target for ad classification and bidding |
-| [Slot AMM](https://github.com/Gaganub/Slot-Solana-Automated-Market-Maker-AMM-) | **≈400 ms** | Approximate duration of one Solana slot used to group orders |
+| LEOS | **32 ms** | Communication target between the bus controller and remote terminal |
+| [axp.one](https://github.com/Gaganub/axp-one) | **200 ms** | Design target for ad classification and bidding |
+| [Slot AMM](https://github.com/Gaganub/Slot-Solana-Automated-Market-Maker-AMM-) | **≈400 ms** | Approximate duration of one Solana slot used to group orders |
 
-The diagram uses an 800 ms simulation at one-tenth speed. [Profile and timing calculation in Python](notes/profile.py)
+The animation shows 800 ms of activity at one-tenth speed. [Profile and timing calculation in Python](notes/profile.py)
 
-## <img src="assets/sec-02.svg" width="46" height="22" alt="02">Projects
+## <img src="assets/sec-02.svg" width="46" height="22" alt="02">Experience
+
+### Space Energy Systems Private Limited
+
+**Application Engineer** · June 2025 – present · Bengaluru, India  
+**Deputation** · U R Rao Satellite Centre, ISRO  
+**Internships** · July–September 2024 and February–May 2025
+
+#### Business & Executive Operations
+
+In the Founder’s Office, I prepare investor presentations on our projects, delivery milestones and funding needs. I also helped contact venture capital firms and family offices in India and Singapore for the company’s planned **US$5 million Series A**.
+
+#### Aerospace, avionics and radar
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/bench-mobile.svg">
+  <img src="assets/bench.svg" width="100%" alt="Illustrative avionics test bench with a simulated analog ramp and a pulse-width modulation signal whose duty cycle varies with the dial.">
+</picture>
+
+| Project | Work |
+| --- | --- |
+| **Gaganyaan G1 test software** | Built a React interface and connected the Rust backend to the hardware vendor’s C++ libraries through a foreign function interface (FFI). Managed memory ownership and used mutexes to synchronize access across languages. Wrote code to initialize the PCI board, generate analog ramps and adjust pulse-width modulation (PWM). |
+| **LEOS ground test console** | Developed a C++ and Qt 6.10 console with RS-232 probing, USB polling with automatic fallback and multithreaded MIL-STD-1553B communication. Targeted 32 ms between the bus controller (BC) and remote terminal (RT). |
+| **Weather radar** | Reviewed the LROSE TITAN code and studied how HAWKEYE processes radar data. |
+
+#### Battery monitoring and analytics
+
+I built a prototype that streams battery pack data over MQTT to AWS IoT Core. AWS Lambda processes the readings and stores them in Amazon S3. The frontend polls for updates every **five seconds**.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/battery-mobile.svg">
+  <img src="assets/battery.svg" width="100%" alt="Battery pack telemetry over MQTT to AWS IoT Core, AWS Lambda and Amazon S3">
+</picture>
+
+- Designed a relational database for users, plants and devices. Used AWS Cognito to control access to each plant and device.
+- Redesigned the React and Material UI frontend, improved state management and memoization, and built a React Native mobile app.
+- Compared state-of-charge models using public data from LG and Panasonic cells and chose XGBoost for the application.
+- Conducted prior art searches for battery monitoring patents using USPTO, Espacenet, CNIPA and IPO records.
+
+| Model | Evaluation metric | Result |
+| --- | --- | ---: |
+| XGBoost | Coefficient of determination (R²) | **0.93** |
+| LSTM | Test RMSE | **≈ 0.0899** |
+
+#### Enterprise applications
+
+**C2C** · Built galleries, search and filters in React and Material UI to help users find architects. Integrated AWS Cognito authentication with the application’s MySQL backend.
+
+**Vishwachetana Vidyaniketana** · Led the frontend team for the school’s React Native app for enrollment, attendance and fees. Demonstrated the app on site, gathered feedback and mentored junior developers.
+
+| Area | Implementation |
+| --- | --- |
+| Identity | On-premises Keycloak, role-based access, JWT refresh and Twilio OTP recovery |
+| Onboarding | Idempotent bulk Excel imports with Keycloak, Twilio and MongoDB Agenda |
+| Operations | Atomic database transactions, Winston logging and cost estimates for SSL, backups and on-premises hosting |
+
+> **Confidentiality and verification**  
+> An NDA covers my engineering work at Space Energy Systems and URSC. The company’s director or HR team can verify my work. I publish only independent and hackathon projects here. I keep company code, screenshots and internal materials private.
+
+### Mercor
+
+**AI Engineering Contributor** · Part-time independent contractor  
+November 2026 – present · Remote · 10–15 hours per week
+
+I write and review software engineering and reasoning tasks, prepare datasets for testing and evaluate model responses.
+
+### Independent startup scouting
+
+**Deep tech and enterprise AI** · Bengaluru and Singapore · 2025 – present
+
+I find and evaluate pre-seed and seed-stage startups for venture capital firms and family offices. I meet founders at hackathons and through research groups and founder networks.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/scout-mobile.svg">
+  <img src="assets/scout.svg" width="100%" alt="Bengaluru and Singapore. I scout startups in aerospace, robotics, energy and enterprise AI.">
+</picture>
+
+| Investment area | Focus |
+| :--- | :--- |
+| Aerospace | Avionics, testing systems and aerospace infrastructure |
+| Robotics | Automation and hardware-intensive products |
+| Energy | Battery monitoring, analytics and energy systems |
+| Enterprise AI | AI infrastructure and workflow automation |
+
+[Tablon scouting profile](https://mytablon.com/profile/gagan-biradar-2we)
+
+## <img src="assets/sec-03.svg" width="46" height="22" alt="03">Projects
 
 *[axp.one](https://github.com/Gaganub/axp-one) and [Slot AMM](https://github.com/Gaganub/Slot-Solana-Automated-Market-Maker-AMM-) interfaces with sample data.*
 
@@ -48,18 +136,22 @@ The diagram uses an 800 ms simulation at one-tenth speed. [Profile and timing ca
   <img src="assets/campaigns.svg" width="374" alt="Of 128 planned campaigns, 39 delivered ads, 65 competed without deliveries, 21 were idle and three channel openings expired.">
 </p>
 
-I built an exchange that displays a sponsored card alongside an independently generated AI answer. ContextHint retrieves campaign information and Jev evaluates relevance. A first-price auction selects the highest eligible bid within budget.
+**axp.one** is a startup co-founded by [Manik Biradar](https://www.linkedin.com/in/manikbiradar2003/) and [Akshat Gada](https://www.linkedin.com/in/akshat-gada-719076228/). I joined them at the **TOKEN2049 ORIGINS Hackathon** to work on technical improvements to the existing exchange. The three of us presented the updated product in Singapore.
 
-The winning bid reserves funds. A signed delivery receipt confirms that the publisher inserted the card. Each accepted receipt updates a cumulative off-chain voucher. The Solana payment channel settles the publisher’s earnings and refunds the unused balance to the sponsor.
+[axp.one](https://colosseum.com/arena/projects/axp-1) later won **US$10,000** as one of [10 Tempo Track winners](https://blog.colosseum.com/announcing-the-winners-of-crypto-worlds-fair/) at Colosseum’s **2026 Crypto World’s Fair**.
+
+The app generates its answer independently of the ad auction. ContextHint retrieves campaign details and Jev checks which ads fit the question. A first-price auction selects the highest eligible bid within budget. The winning ad appears on a sponsored card next to the answer.
+
+The exchange reserves the winning bid amount. A signed receipt confirms that the publisher displayed the card. Each accepted receipt updates a cumulative off-chain voucher. The Solana payment channel pays the publisher and returns the unused balance to the sponsor.
 
 | Test | Result |
 | --- | --- |
-| Solana devnet · 7 October 2026 | 824 accepted deliveries from 825 started requests, against a plan of 1,024. The test used fictional advertisers. |
+| Solana devnet · 7 October 2026 | Of 1,024 planned requests, 825 started and 824 resulted in accepted deliveries. The test used fictional advertisers. |
 | Campaigns | 125 of 128 planned channels opened and settled. Of those, 39 delivered ads and 86 received full refunds. |
 | Settlement | 250 verified transactions. Of 6.250 test USDC deposited, 1.236 went to the publisher and 5.014 returned to the sponsor. |
 | Local simulation | 1,052,672 synthetic voucher updates with a p95 authorization latency of 21.923 ms. |
 
-[Product video](https://github.com/Gaganub/axp-one/blob/b27f8865bf9b6641113c0819a3f12899a151234d/apps/marketing/public/video/product-walkthrough.mp4) · [Architecture](https://github.com/Gaganub/axp-one/blob/b27f8865bf9b6641113c0819a3f12899a151234d/docs/ARCHITECTURE.md) · [Benchmark](https://github.com/Gaganub/axp-one/blob/b27f8865bf9b6641113c0819a3f12899a151234d/BENCHMARK.md) · [Campaign analysis](notes/axp.md)
+[Product video](https://github.com/Gaganub/axp-one/blob/b27f8865bf9b6641113c0819a3f12899a151234d/apps/marketing/public/video/product-walkthrough.mp4) · [Architecture](https://github.com/Gaganub/axp-one/blob/b27f8865bf9b6641113c0819a3f12899a151234d/docs/ARCHITECTURE.md) · [Benchmark](https://github.com/Gaganub/axp-one/blob/b27f8865bf9b6641113c0819a3f12899a151234d/BENCHMARK.md) · [Campaign analysis](notes/axp.md) · [My post on X](https://x.com/GaganUBiradar/status/2133992517666509178?Ow=_9pPBGwrxCFbI3eVkaA)
 
 ### [Slot AMM](https://github.com/Gaganub/Slot-Solana-Automated-Market-Maker-AMM-)
 
@@ -72,11 +164,11 @@ The winning bid reserves funds. A signed delivery receipt confirms that the publ
 
 I built an automated market maker using Rust and Anchor. The program groups orders by pool and Solana slot. Once the slot ends, a keeper triggers settlement at a single clearing price. Only the net imbalance reaches the pool.
 
-**Five-order test** · With initial reserves of 2,000,000 A and 13,200 B, the five orders give a clearing price of `2,003,000 / 13,210`, or **151.63 A per B**. A local Python calculation reproduced the same price and individual outputs for all 120 orderings within this batch.
+**Five-order test** · Starting with reserves of 2,000,000 A and 13,200 B, the batch cleared at `2,003,000 / 13,210`, or **151.63 A per B**. I replayed all 120 possible order sequences locally in Python. The clearing price and each order’s payout stayed the same.
 
 | Component | Implementation |
 | --- | --- |
-| Program | Approximately 1,200 lines of Rust with Anchor. The program uses 128-bit integers, rounds payouts down to token units and refunds the input if the minimum output is missed. |
+| Program | Approximately 1,200 lines of Rust with Anchor. The program uses 128-bit integers, rounds payouts down to whole token units and refunds the input if the payout falls below the specified minimum. |
 | Devnet demo | Next.js 16, React 19, TypeScript and a Bun service for clearing batches |
 | Local validator | The [repository](https://github.com/Gaganub/Slot-Solana-Automated-Market-Maker-AMM-/blob/4ff1047871eddd6d343737e539c2af0de65bb0ae/README.md#L156-L159) reports 11/11 tests passing and approximately 8,196 compute units for `clear_slot_batch`. |
 
@@ -84,14 +176,14 @@ I built an automated market maker using Rust and Anchor. The program groups orde
 
 ### [Payment platform](https://github.com/Gaganub/System-Design-and-Protocols-For-Agentic-Payment-Architecture)
 
-I designed a distributed payment architecture targeting **50,000+ transactions per second**. It uses Redis Sorted Sets for priority scheduling, Saga and Outbox patterns for consistency, PostgreSQL for storage, Terraform for infrastructure, and Envoy and Istio for traffic management.
+I designed a distributed payment system with a target of **50,000+ transactions per second**. Redis Sorted Sets prioritize payments. The system uses PostgreSQL for storage and the Saga and Outbox patterns for consistency. Terraform provisions the infrastructure. Envoy and Istio manage traffic.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/payment-mobile.svg">
   <img src="assets/payment.svg" width="100%" alt="If the outbox write fails, the payment coordinator attempts to reverse the credit before reversing the debit.">
 </picture>
 
-The Python coordinator records each step, undoes completed steps in reverse order after a failure and skips transactions already marked completed or failed. The repository reports **17/17 CI tests passing**.
+The Python coordinator records each step. If a step fails, it undoes the completed steps in reverse order. It skips transactions already marked as completed or failed. The repository reports **17/17 CI tests passing**.
 
 [Coordinator](https://github.com/Gaganub/System-Design-and-Protocols-For-Agentic-Payment-Architecture/blob/b4484cef4df4f84530818272260729da19254c41/payment-platform-impl/saga/orchestrator.py) · [Transaction steps](https://github.com/Gaganub/System-Design-and-Protocols-For-Agentic-Payment-Architecture/blob/b4484cef4df4f84530818272260729da19254c41/payment-platform-impl/saga/steps/__init__.py) · [Priority scheduling](https://github.com/Gaganub/System-Design-and-Protocols-For-Agentic-Payment-Architecture/blob/b4484cef4df4f84530818272260729da19254c41/payment-platform-arch/docs/scheduling.md)
 
@@ -104,107 +196,21 @@ The Python coordinator records each step, undoes completed steps in reverse orde
 
 | Project | Work |
 | --- | --- |
-| **Warpspeed ’25** | Built a TypeScript dashboard for multi-step enterprise AI workflows at Lightspeed India’s Warpspeed GenAI Hackathon. |
-| [**VoiceVault**](https://github.com/Gaganub/VoiceVault) | Built a multi-model voice analysis and memory assistant at Bolt’s hackathon using Groq, Hugging Face, Cohere and OpenAI. |
+| **Warpspeed ’25** | Built a TypeScript dashboard to manage multi-step enterprise workflows at Lightspeed India’s Warpspeed GenAI Hackathon. |
+| [**VoiceVault**](https://github.com/Gaganub/VoiceVault) | Built a voice analysis and memory assistant at Bolt’s hackathon using Groq, Hugging Face, Cohere and OpenAI. |
 | [**Edge Vision**](https://github.com/Gaganub/Computer-Vision-for-Vision-Tracking) | Benchmarked real-time tracking on a 640 × 480 edge camera. Tested YOLO and DeepSORT. The public version documents blob detection with Python, OpenCV and PyQt. |
 | [**LinkSphere**](https://github.com/Gaganub/Linksphere) | Designed authentication, messaging, profiles and connection requests for a React Native app using GraphQL, Apollo, Node.js and PostgreSQL. |
 | [**STRKVeil**](https://github.com/Gaganub/STRKVeil) | Prototyped a Starknet swap interface with a simulated wallet. I explored Cairo and ZK-STARKs for transaction privacy. |
-| [**WhisperWeave**](https://github.com/Gaganub/Whisper-Weave) | Explored private collaborative storytelling using Compact on Cardano’s Midnight sidechain. |
+| [**WhisperWeave**](https://github.com/Gaganub/Whisper-Weave) | Used Compact on Cardano’s Midnight sidechain to explore how people could write stories together privately. |
 | [**ArBi Freelance**](https://github.com/Gaganub/ArBi-Freelance) | Built a freelance marketplace with Layer 2 escrow for Arbitrum Open House. [Arbitrum Sepolia version](https://github.com/Gaganub/ArBi-Freelance-Arbitrium-Sepolia) |
 | [**Stock market assistant**](https://github.com/Gaganub/Stock-Market-Prediction-using-Python) | Combined fundamental company data with investor risk profiles. |
 | [**Formula 1 predictions**](https://github.com/Gaganub/Data-Analysis-For-F1-Predictions) | Used FastF1 data, historical results and qualifying times to estimate race outcomes with gradient boosting. |
 
 [All public repositories](https://github.com/Gaganub?tab=repositories)
 
-## <img src="assets/sec-03.svg" width="46" height="22" alt="03">Experience
-
-### Space Energy Systems Private Limited
-
-**Application Engineer** · June 2025 – present · Bengaluru, India  
-**Deputation** · U R Rao Satellite Centre, ISRO  
-**Internships** · July–September 2024 and February–May 2025
-
-#### Business & Executive Operations
-
-In the Founder’s Office, I prepare investor presentations covering the company’s projects, delivery milestones and funding requirements. I supported outreach to venture capital firms and family offices in India and Singapore for the company’s **US$5 million Series A target**.
-
-#### Aerospace, avionics and radar
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/bench-mobile.svg">
-  <img src="assets/bench.svg" width="100%" alt="Illustrative avionics test bench with a simulated analog ramp and a pulse-width modulation signal whose duty cycle varies with the dial.">
-</picture>
-
-| Project | Work |
-| --- | --- |
-| **Gaganyaan G1 test software** | Connected a Rust backend to vendor C++ libraries through a foreign function interface (FFI), with a React frontend. Managed memory ownership and mutex synchronization across languages. Implemented PCI board initialization, analog ramp generation and configurable pulse-width modulation (PWM). |
-| **LEOS ground test console** | Developed a C++ and Qt 6.10 console with RS-232 probing, USB polling with automatic fallback and multithreaded MIL-STD-1553B communication. Targeted 32 ms between the bus controller (BC) and remote terminal (RT). |
-| **Weather radar** | Studied the LROSE TITAN codebase and the architecture of HAWKEYE radar processing components. |
-
-#### Battery monitoring and analytics
-
-I built a prototype that streams battery pack data over MQTT to AWS IoT Core. AWS Lambda processes the readings and stores them in Amazon S3. The frontend polls for updates every **five seconds**.
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/battery-mobile.svg">
-  <img src="assets/battery.svg" width="100%" alt="Battery pack telemetry over MQTT to AWS IoT Core, AWS Lambda and Amazon S3">
-</picture>
-
-- Designed relational schemas for multiple users, plants and devices. Implemented plant-level and device-level access controls with AWS Cognito.
-- Redesigned the React and Material UI frontend, improved state management and memoization, and built a React Native mobile app.
-- Evaluated state-of-charge models on public LG and Panasonic battery cell datasets and selected XGBoost for the application.
-- Searched USPTO, Espacenet, CNIPA and IPO records for prior art to support battery monitoring system patent filings.
-
-| Model | Evaluation metric | Result |
-| --- | --- | ---: |
-| XGBoost | Coefficient of determination (R²) | **0.93** |
-| LSTM | Test RMSE | **≈ 0.0899** |
-
-#### Enterprise applications
-
-**C2C** · Built React and Material UI interfaces for architect discovery, including galleries, search and filters. Integrated AWS Cognito authentication with MySQL workflows.
-
-**Vishwachetana Vidyaniketana** · Led frontend development for the React Native app, covering enrollment, attendance and fee management. Conducted on-site demos, collected feedback and mentored junior developers.
-
-| Area | Implementation |
-| --- | --- |
-| Identity | On-premises Keycloak, role-based access, JWT refresh and Twilio OTP recovery |
-| Onboarding | Idempotent bulk Excel imports with Keycloak, Twilio and MongoDB Agenda |
-| Operations | Atomic database transactions, Winston logging and cost estimates for SSL, backups and on-premises hosting |
-
-> **Confidentiality and verification**  
-> My engineering work at Space Energy Systems and URSC is under NDA. The company’s director or HR team can verify my role and contributions. My public repositories contain independent and hackathon work. They exclude proprietary code, screenshots and internal materials.
-
-### Mercor
-
-**AI Engineering Contributor** · Part-time independent contractor  
-November 2026 – present · Remote · 10–15 hours per week
-
-I write and peer-review software engineering and reasoning tasks, prepare technical evaluation datasets and assess AI model responses.
-
-### Independent startup scouting
-
-**Deep tech and enterprise AI** · Bengaluru and Singapore · 2025 – present
-
-I source and evaluate pre-seed and seed-stage startups for venture capital firms and family offices through founder networks, research communities and hackathons.
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/scout-mobile.svg">
-  <img src="assets/scout.svg" width="100%" alt="Bengaluru and Singapore. I scout startups in aerospace, robotics, energy and enterprise AI.">
-</picture>
-
-| Investment area | Focus |
-| :--- | :--- |
-| Aerospace | Avionics, testing systems and aerospace infrastructure |
-| Robotics | Automation and hardware-intensive products |
-| Energy | Battery intelligence and energy systems |
-| Enterprise AI | AI infrastructure and autonomous workflows |
-
-[Tablon scouting profile](https://mytablon.com/profile/gagan-biradar-2we)
-
 ## <img src="assets/sec-04.svg" width="46" height="22" alt="04">AI systems
 
-I built and run a private multi-agent system on AWS. Python services and n8n workflows use LLM APIs to sort email, prepare daily digests, track calendar events and manage GitHub tasks.
+I built and run a private multi-agent system on AWS. It uses Python, n8n and LLM APIs to sort my email, prepare a daily summary, track calendar events and manage GitHub tasks.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/agents-mobile.svg">
@@ -222,7 +228,7 @@ I built and run a private multi-agent system on AWS. Python services and n8n wor
 
 **Bridgewater Associates × Global Citizen · Forecasting the Future · 2026**
 
-I submitted **18 forecasts** on macroeconomics and AI infrastructure. My submission received a **Top Tier** designation. The organizers reviewed [more than 1,300 submissions](https://www.globalcitizen.org/en/content/bridgewater-and-global-citizen-name-five-winners-o/).
+My **18 forecasts** on macroeconomics and AI infrastructure earned a **Top Tier** rating. The organizers reviewed [more than 1,300 submissions](https://www.globalcitizen.org/en/content/bridgewater-and-global-citizen-name-five-winners-o/).
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/forecast-mobile.svg">
@@ -233,10 +239,10 @@ I submitted **18 forecasts** on macroeconomics and AI infrastructure. My submiss
 
 ## <img src="assets/sec-06.svg" width="46" height="22" alt="06">Research and publications
 
-**[Soul Sync — Connect Through Emotions](https://ijsrem.com/download/soul-sync-connect-through-emotions)**  
+**[Soul Sync: Connect Through Emotions](https://ijsrem.com/download/soul-sync-connect-through-emotions)**  
 *International Journal of Scientific Research in Engineering and Management*, volume 9, issue 5 · 16 May 2025 · [DOI 10.55041/IJSREM48110](https://doi.org/10.55041/IJSREM48110)
 
-I coauthored a paper on emotion analysis, sentiment modeling and personalized recommendations for an offline-first social platform with user-controlled privacy settings.
+I coauthored this paper on how an offline-first social platform can use emotion analysis and sentiment models to personalize recommendations. Users control their privacy settings.
 
 **Independent study** · MIT OpenCourseWare and MITx · 2022–2025  
 Predictive modeling, anomaly detection, stochastic risk forecasting, machine learning, computational biology and biomedical science.
@@ -245,10 +251,11 @@ Predictive modeling, anomaly detection, stochastic risk forecasting, machine lea
 
 ## <img src="assets/sec-07.svg" width="46" height="22" alt="07">Competitions and grants
 
-I’ve participated in **15+ hackathons**.
+I've taken part in **15+ hackathons**.
 
 | Program | Project or result |
 | --- | --- |
+| Colosseum Crypto World’s Fair · 2026 | [axp.one](https://colosseum.com/arena/projects/axp-1) · [**Tempo Track winner**](https://blog.colosseum.com/announcing-the-winners-of-crypto-worlds-fair/) · US$10,000 prize |
 | Pine Labs Online & AWS Playground · 2026 | Shortlisted for an AI commerce workflow |
 | Vibeathon · Replit × Polaris · 2025 | **Top 20 finalist** among 1,200+ participants |
 | IISc ART Park and KSCST · 2024–25 | **ProMailAI** received R&D funding through the 48th Student Project Programme. [Project 48S_BE_2802, entry 1327](https://www.kscst.org.in/spp/48_series/08_48S_SPP_sanctioned_projects_22April2025.pdf#page=321) |
@@ -258,9 +265,9 @@ I’ve participated in **15+ hackathons**.
 
 | Event | Entry |
 | --- | --- |
-| TOKEN2049 ORIGINS · 2026 | [axp.one](https://github.com/Gaganub/axp-one) · Advertising exchange for AI answers |
+| TOKEN2049 ORIGINS · 2026 | [axp.one](https://github.com/Gaganub/axp-one) · Worked on the existing ad exchange and presented it with both founders |
 | Colosseum Arena and Solana Hacker House · 2026 | [Slot AMM](https://github.com/Gaganub/Slot-Solana-Automated-Market-Maker-AMM-) · Uniform-price batch auction |
-| Lightspeed India Warpspeed · 2025 | Enterprise agent workflow dashboard |
+| Lightspeed India Warpspeed · 2025 | Dashboard for managing enterprise AI workflows |
 | Bolt World’s Largest Hackathon · 2025 | VoiceVault · 128,574 participants |
 | Atlassian Codegeist Unleashed · 2025 | Forge AI development lifecycle tool · 1,689 participants |
 | Arbitrum Open House · 2025 | ArBi Freelance · 500+ participants |
@@ -273,7 +280,7 @@ I’ve participated in **15+ hackathons**.
 
 | Institution | Program and coursework |
 | --- | --- |
-| **WorldQuant University** | **M.Sc. in Financial Engineering** · January 2026 – December 2027 (expected). Distance learning alongside full-time work. Stochastic modeling, financial econometrics, derivative pricing, machine learning, deep learning and quantitative risk. |
+| **WorldQuant University** | **M.Sc. in Financial Engineering** · January 2026 – December 2027 (expected). I study remotely while working full time. Stochastic modeling, financial econometrics, derivative pricing, machine learning, deep learning and quantitative risk. |
 | **Corporate Finance Institute (CFI)** | Corporate finance and financial modeling · Ongoing, self-paced. Financial statement analysis, corporate valuation, capital structure and accounting fundamentals. |
 | **SDM College of Engineering & Technology**, Dharwad | **B.E. in Information Science and Engineering** · 2021–2025 · First Class with Distinction. CGPA 7.13/10.0 and eighth-semester SGPA 9.08/10.0. |
 | **Smt. Vidya P. Hanchinmani PU College**, Dharwad | Physics, chemistry, mathematics and biology (PCMB) · 2019–2021 · 84%. |
