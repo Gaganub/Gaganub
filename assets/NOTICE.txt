@@ -1,0 +1,56 @@
+Artwork credits
+
+The scouting illustration uses public domain land data from Natural Earth, 1:110m.
+The avionics bench and Edge Vision drawings are original illustrations made with synthetic signals and a simulated eye. They contain no mission data, camera footage or images of an actual test system.
+
+The flight instrument, city illustrations and charts were drawn for this profile.
+The axp.one and Slot AMM graphics use the project marks as references.
+https://github.com/Gaganub/axp-one
+https://github.com/Gaganub/Slot-Solana-Automated-Market-Maker-AMM-
+The compass is an original illustration for the Tablon link.
+The logos identify the respective services and their owners.
+
+Technology and contact icons, adapted from Skill Icons
+https://github.com/tandpfun/skill-icons/tree/7f7e691e71aec64e8354bf697835e009d1ad80f8
+
+MIT License
+
+Copyright (c) 2022 tandpfun
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+
+Additional technology and contact icons, adapted from Skill Icons
+https://github.com/LelouchFR/skill-icons/tree/e40d5eb4b7496c7abaa0021b0d951a3219644372
+
+Copyright 2024 Baptiste Zahnow
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Demo screenshots, reproduced unchanged from the two project repositories
+axp-demo.png
+https://github.com/Gaganub/axp-one/blob/b27f8865bf9b6641113c0819a3f12899a151234d/docs/frontend/reviews/shots/landing-v7/motion/hero-1440-p0.png
+
+slot-demo.png
+https://github.com/Gaganub/Slot-Solana-Automated-Market-Maker-AMM-/blob/4ff1047871eddd6d343737e539c2af0de65bb0ae/docs/screenshots/desktop.png
