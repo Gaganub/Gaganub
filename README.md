@@ -46,8 +46,7 @@ The animation shows 800 ms of activity at one-tenth speed. [Profile and timing c
 **Internships** · July–September 2024 and February–May 2025
 
 #### Business & Executive Operations
-
-In the Founder’s Office, I prepare investor presentations on our projects, delivery milestones and funding needs. I also helped contact venture capital firms and family offices in India and Singapore for the company’s planned **US$5 million Series A**.
+At the Founder’s Office, alongside day-to-day technical work, I am involved in core business operations, handling official functions such as procurement, financial follow-ups, documentation, contracts, and tender-related tasks. I also prepare investor presentations covering our projects, delivery milestones, and funding requirements. Additionally, I have assisted in reaching out to venture capital firms, institutional investment firms, and family offices across India and Singapore to support the company’s planned **US$5 million Series A**.
 
 #### Aerospace, avionics and radar
 
