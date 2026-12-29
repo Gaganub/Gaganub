@@ -135,7 +135,7 @@ I find and evaluate pre-seed and seed-stage startups for venture capital firms a
   <img src="assets/campaigns.svg" width="374" alt="Of 128 planned campaigns, 39 delivered ads, 65 competed without deliveries, 21 were idle and three channel openings expired.">
 </p>
 
-**axp.one** is a startup co-founded by [Manik Biradar](https://www.linkedin.com/in/manikbiradar2003/) and [Akshat Gada](https://www.linkedin.com/in/akshat-gada-719076228/). I joined them at the **TOKEN2049 ORIGINS Hackathon** to work on technical improvements to the existing exchange. The three of us presented the updated product in Singapore.
+**axp.one** is a startup co-founded by [Manik Biradar](https://www.linkedin.com/in/manikbiradar2003/) and [Akshat Gada](https://www.linkedin.com/in/akshat-gada-719076228/). They joined them at the **TOKEN2049 ORIGINS Hackathon** to work on technical improvements to the existing exchange. The three of us presented the updated product in Singapore.
 
 [axp.one](https://colosseum.com/arena/projects/axp-1) later won **US$10,000** as one of [10 Tempo Track winners](https://blog.colosseum.com/announcing-the-winners-of-crypto-worlds-fair/) at Colosseum’s **2026 Crypto World’s Fair**.
 
