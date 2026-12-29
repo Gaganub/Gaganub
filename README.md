@@ -31,7 +31,7 @@ I'm pursuing an **M.Sc. in Financial Engineering** by distance learning at **Wor
 
 | Project | Timing | Application |
 | --- | ---: | --- |
-| LEOS | **32 ms** | Communication target between the bus controller and remote terminal |
+| LEOS - Fibre Optic Gyroscope (FOG) | **32 ms** | Communication target between the bus controller and remote terminal |
 | [axp.one](https://github.com/Gaganub/axp-one) | **200 ms** | Design target for ad classification and bidding |
 | [Slot AMM](https://github.com/Gaganub/Slot-Solana-Automated-Market-Maker-AMM-) | **≈400 ms** | Approximate duration of one Solana slot used to group orders |
 
