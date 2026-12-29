@@ -16,7 +16,7 @@ I'm **Gagan Umesh Biradar**, an **Application Engineer** at **Space Energy Syste
 
 I write **avionics test software** and build monitoring applications for **battery management systems (BMS)**. I also handle **business and executive operations** in the Founder’s Office.
 
-I evaluate AI models at **[Mercor](#mercor)** and scout early-stage startups in **[Bengaluru and Singapore](#independent-startup-scouting)** for family offices and other investors.
+I evaluate and develop workflow-based training data for Frointer AI model development under the project names Odin and Dawn at **[Mercor](#mercor)** and scout early-stage and early-revenue startups in **[Bengaluru (across the Indian startup ecosystem) and Singapore](#independent-startup-scouting)** for family offices and other investors.
 
 I'm pursuing an **M.Sc. in Financial Engineering** by distance learning at **WorldQuant University** and studying corporate finance through the **Corporate Finance Institute (CFI)**.
 
